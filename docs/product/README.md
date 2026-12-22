@@ -19,12 +19,11 @@
 | [10-privacy.md](10-privacy.md) | Видимость данных, экспорт и удаление аккаунта |
 | [11-moderation.md](11-moderation.md) | Роли, очереди модерации, жалобы |
 | [12-key-scenarios.md](12-key-scenarios.md) | Сквозные сценарии «от начала до конца» |
-| [13-business-and-strategy.md](13-business-and-strategy.md) | Бизнес-модель, конкуренты, стратегия запуска, риски, план развития |
+| [13-business-and-strategy.md](13-business-and-strategy.md) | Бизнес-модель по этапам, стратегия запуска, риски |
 | [14-clubs.md](14-clubs.md) | Клубы и команды |
 | [15-rankings-and-series.md](15-rankings-and-series.md) | Серии забегов, сезонные цели, итоги года, рейтинги |
 | [16-integrations.md](16-integrations.md) | Интеграции со Strava и Garmin |
 | [17-premium.md](17-premium.md) | Премиум-подписка: что платно, что бесплатно всегда |
-| [18-store.md](18-store.md) | Магазин: печать по заказу и аксессуары для медалей (этап монетизации базы) |
 | [19-growth.md](19-growth.md) | Рост: забеги-якоря, клубы, механики роста в продукте, все метрики, риски |
 | [decisions.md](decisions.md) | Журнал принятых решений и список открытых вопросов |
 
