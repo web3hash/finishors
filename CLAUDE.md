@@ -1,4 +1,4 @@
-# RunMedals
+# Finishory
 
 > Your running history. One place.
 
